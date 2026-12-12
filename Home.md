@@ -1,8 +1,11 @@
 # Evidence Loop Vercel Web Analytics Connector
 
-<img align="right" width="205" src="https://raw.githubusercontent.com/wiki/NavidBroumandfar/evidence-loop-vercel-web-analytics-connector/images/guide.png" alt="Three page reports feed one site-wide traffic chart.">
-
 **Can an aggregate traffic report tell you which article worked?** First check the level at which the measurements were collected.
+
+<picture>
+  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NavidBroumandfar/evidence-loop-vercel-web-analytics-connector/a89afca376be3cf60922afa2a86c9a7166dd1c8e/docs/visuals/workflow-mobile.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/NavidBroumandfar/evidence-loop-vercel-web-analytics-connector/a89afca376be3cf60922afa2a86c9a7166dd1c8e/docs/visuals/workflow.svg" alt="The connector checks site identity before collection, then validates the response. A failed check produces no envelope.">
+</picture>
 
 ## Read the sample exchange document
 
