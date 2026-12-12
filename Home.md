@@ -1,5 +1,7 @@
 # Evidence Loop Vercel Web Analytics Connector
 
+<img align="right" width="205" src="https://raw.githubusercontent.com/wiki/NavidBroumandfar/evidence-loop-vercel-web-analytics-connector/images/guide.png" alt="Three page reports feed one site-wide traffic chart.">
+
 **Can an aggregate traffic report tell you which article worked?** First check the level at which the measurements were collected.
 
 ## Read the sample exchange document
